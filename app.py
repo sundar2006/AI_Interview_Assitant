@@ -10,7 +10,7 @@ st.caption("✨ Created by SUNDAR S")
 st.sidebar.title("📌 My Information")
 
 with st.sidebar.expander("👤 My Profile", expanded=True):
-    st.write("**Name:** S. Dhanush Sri")
+    st.write("**Name:** SUNDAR S")
     st.write("**Year:** Third Year")
     st.write("**College:** Sethu Institute of Technology")
 
